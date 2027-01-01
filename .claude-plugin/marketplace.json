@@ -1,0 +1,19 @@
+{
+  "name": "compound-v",
+  "description": "Compound V: plugins that give Claude new powers, for beginners and professionals.",
+  "owner": {
+    "name": "Compound V"
+  },
+  "plugins": [
+    {
+      "name": "grill-v",
+      "source": "./plugins/grill-v",
+      "description": "Interviews you about an idea or a running project, one question at a time, until the plan is clear. Starts only with /grill-v."
+    },
+    {
+      "name": "team-v",
+      "source": "./plugins/team-v",
+      "description": "For tasks that are too big for one AI: a chief, several AIs and an independent checker work as a team. Uses several times more of your usage. Starts only with /team-v."
+    }
+  ]
+}

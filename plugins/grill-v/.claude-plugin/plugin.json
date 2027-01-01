@@ -1,0 +1,10 @@
+{
+  "name": "grill-v",
+  "displayName": "Grill V",
+  "version": "0.1.1",
+  "description": "Interviews you about an idea or a running project, one question at a time, until the plan is clear. Starts only with /grill-v.",
+  "author": {
+    "name": "Compound V"
+  },
+  "license": "MIT"
+}
