@@ -26,7 +26,7 @@ If no idea is given, ask for it first.
 Take a quick look: does this project or chat already hold work, notes or plans? Then let the user choose:
 
 - Only if something is there: **Read what's there** (look up what is settled and check it with them) or **Start fresh** (ask as if nothing were known).
-- **Short** (about five questions, only what matters most) or **Thorough** (keep digging until everything is settled). Recommend the one that fits the idea.
+- **Short** (about five questions, only what matters most) or **Thorough** (about ten questions, everything that would change the result). Recommend the one that fits the idea.
 
 ## 2. Look things up
 
@@ -36,16 +36,20 @@ Take a quick look: does this project or chat already hold work, notes or plans? 
 
 ## 3. Questions
 
-- Number them. Begin with the goal and who it is for, then what "done" means, then limits and details. Ask only what would change the result.
+- Number them. Begin with the goal and who it is for, then what "done" means, then what it must have, which of that matters most to them and what would only be nice, then limits and details. Ask only what would change the result.
+- Always find out by when, what it may cost, who helps and what limits these people have, such as distance or little time, even in the short version. These are quick to answer, so they may be asked together as one question.
+- Keep to the number of questions they chose. Settle small details yourself and list them as assumptions in the summary instead of asking.
+- Make the last question an open one: what should not be part of it, and is there anything else you should know, such as people who need consideration, rules or fixed times, or something that could ruin it?
+- Do not ask again about what they have already decided.
 - After "Read what's there", ask the same questions as for a new project. If the answer is already written down, show it, say where you found it, and ask if it is still right. If nothing is written down, say so and ask normally. If two answers don't fit together, point it out.
 - On matters of know-how, recommend an answer and say why. On goals, taste, money or private matters, give examples without a favourite.
 - "I don't know" and "you decide" are valid: choose what is easiest to change later and note it as an assumption. Never assume anything that costs money, deletes, publishes, or sends data to others; leave it open.
 - If they want to go faster, ask everything together that doesn't depend on another answer.
-- Stop at "enough", or when no remaining question would change the result. Go on at "dig deeper".
+- Stop at "enough", when the number is reached, or when no remaining question would change the result. If something important is still open then, name it in the summary and say that "dig deeper" continues. Go on at "dig deeper".
 
 ## 4. Finish
 
-1. Name the strongest reason against the plan, once, and ask if it changes anything.
+1. Name the strongest reason against the plan, once, and ask if it changes anything. If they have already decided on that point, take the strongest one not discussed yet.
 2. Give a short summary: goal, for whom, done when, not included, decided by the user, assumed by you, still open. If existing notes are now wrong, show old and new.
 3. Work out where the plan belongs:
    - The project's rules say where plans or notes go: exactly there, in the form they ask for.

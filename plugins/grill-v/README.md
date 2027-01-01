@@ -35,7 +35,7 @@ Grill V never starts on its own.
 | Choice | What it means |
 |---|---|
 | **Short** | About five questions, only what matters most |
-| **Thorough** | Claude keeps digging until everything is settled |
+| **Thorough** | About ten questions. Claude settles small details itself and shows them to you at the end. Say "dig deeper" to go on |
 | **Read what's there** | For running projects: the same questions, but Claude shows what is already written down and asks if it is still right |
 | **Start fresh** | For running projects: Claude asks as if nothing were known yet |
 

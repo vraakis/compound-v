@@ -35,7 +35,7 @@ Grill V startet nie von selbst.
 | Auswahl | Was das heißt |
 |---|---|
 | **Kurz** | Ungefähr fünf Fragen, nur das Wichtigste |
-| **Gründlich** | Claude fragt nach, bis alles geklärt ist |
+| **Gründlich** | Ungefähr zehn Fragen. Kleinigkeiten nimmt Claude selbst an und zeigt sie dir am Ende. Mit „bohr nach“ geht es weiter |
 | **Stand auslesen** | Für laufende Projekte: dieselben Fragen, aber Claude zeigt, was schon aufgeschrieben ist, und fragt, ob es noch stimmt |
 | **Von vorne** | Für laufende Projekte: Claude fragt so, als wüsste es noch nichts |
 
