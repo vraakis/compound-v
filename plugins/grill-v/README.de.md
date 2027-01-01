@@ -44,7 +44,7 @@ Claude spricht in deiner Sprache. Die Auswahl kann deshalb etwas anders heißen 
 ## Was passiert
 
 1. **Du wählst,** wie Claude fragen soll.
-2. **Claude sieht nach,** was in deinem Projekt steht. Bevor es im Internet sucht, fragt es dich.
+2. **Claude liest nach,** was in deinem Projekt schon steht, wenn du „Stand auslesen“ gewählt hast. Bevor es im Internet sucht, fragt es dich.
 3. **Du antwortest** auf eine Frage nach der anderen. „Weiß ich nicht“ ist auch eine Antwort.
 4. **Claude widerspricht einmal:** Es nennt den stärksten Grund gegen deinen Plan und fasst dann alles zusammen.
 5. **Du entscheidest,** wo der Plan gespeichert wird: speichern, speichern und anfangen, anderer Ort oder nicht speichern.
@@ -56,6 +56,12 @@ Claude spricht in deiner Sprache. Die Auswahl kann deshalb etwas anders heißen 
 | Hat Regeln für Pläne oder Notizen | Grill V hält sich daran |
 | Hat Regeln, aber keine für Pläne | Grill V schlägt einen Ort vor |
 | Hat keine Regeln | In einen neuen Ordner `plans` |
+
+## Wenn der Plan sehr groß ist
+
+Manche Pläne sind groß genug für mehrere KIs, zum Beispiel eine Recherche mit vielen Themen. Dann sagt Grill V das und gibt dir nach dem Speichern den fertigen Befehl für [Team V](../team-v/README.de.md). Du fügst ihn ein, und Team V arbeitet mit deinem Plan weiter.
+
+Team V ist ein eigenes Plugin und braucht viel mehr von deinem Kontingent. Ohne Team geht es auch: Wähle „Speichern und anfangen“.
 
 ## Gut zu wissen
 

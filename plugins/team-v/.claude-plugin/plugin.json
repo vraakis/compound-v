@@ -1,7 +1,7 @@
 {
   "name": "team-v",
   "displayName": "Team V",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "For tasks that are too big for one AI. A chief splits the work among several AIs, puts the parts together, and has the result checked by one that did not work on it. Starts only with /team-v.",
   "author": {
     "name": "Compound V"

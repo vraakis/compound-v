@@ -1,7 +1,7 @@
 {
   "name": "grill-v",
   "displayName": "Grill V",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Interviews you about an idea or a running project, one question at a time, until the plan is clear. Starts only with /grill-v.",
   "author": {
     "name": "Compound V"

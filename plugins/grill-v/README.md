@@ -42,7 +42,7 @@ Grill V never starts on its own.
 ## What happens
 
 1. **You choose** how Claude should ask.
-2. **Claude looks things up** in your project. It asks before searching the web.
+2. **Claude reads what is already there** in your project, if you chose "Read what's there". It asks before searching the web.
 3. **You answer** one question at a time. "I don't know" is a valid answer.
 4. **Claude objects once:** it names the strongest reason against your plan, then sums everything up.
 5. **You decide** where the plan is saved: save, save and start, different place, or don't save.
@@ -54,6 +54,12 @@ Grill V never starts on its own.
 | Has rules for plans or notes | Grill V follows them |
 | Has rules, but none about plans | Grill V suggests a place |
 | Has no rules | A new folder called `plans` |
+
+## When the plan is very big
+
+Some plans are big enough for several AIs, for example research with many topics. Grill V then says so and, after saving, gives you the finished command for [Team V](../team-v/README.md). You paste it, and Team V continues with your plan.
+
+Team V is a plugin of its own and uses much more of your usage limit. It also works without a team: choose "Save and start".
 
 ## Good to know
 

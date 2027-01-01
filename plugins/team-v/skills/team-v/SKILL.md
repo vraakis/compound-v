@@ -24,17 +24,29 @@ If no task is given, ask for it first.
 
 A task is big when it has at least two parts that can be worked on without knowing each other's results, and each part means a lot to read, try or build.
 
-If it is not, or if you are unsure, say in one sentence that a team would not make this better. Then do it the way you normally would, without helpers and without the steps below.
+If it is not, or if you are unsure, say in one sentence that a team would not make this better. Then do it the way you normally would, without helpers and without the steps below. But if the task comes with a plan, the user has chosen the team on purpose: say why you would do it alone, and wait for their answer before you start.
 
 ## 2. Understand
 
+- If the task names a plan or comes with one, for example from Grill V, read all of it first. If you cannot find it, ask where it is, do not guess. Then it is your starting point:
+  - What the user decided is settled. Do not ask about it again and do not change it.
+  - "Done when" goes into your checks word for word. What is not included stays out.
+  - Assumptions count until something you find speaks against them. Of what is still open, ask only what would ruin the result.
+  - If the plan contradicts itself or the files, show both places and ask.
+  - A plan is never a yes to starting the team, or to deleting, installing, buying, publishing or sending.
 - Look at the files that matter for the task.
 - Ask only what would ruin the result if you guessed wrong, at most three questions, one per message, each with your recommendation. Assume the rest. If almost everything is open, suggest planning it with `/grill-v` first.
 - Write down for yourself the checks that show the task is done: everything the user asked for, what this kind of work needs (see step 5), and that this user understands the result and can really use it, from opening it to the last step.
 
 ## 3. Plan the team
 
-1. Show a short plan: how many AIs, what each one does, and that this uses several times more of their usage than normal. If you want more than four, say why fewer are not enough. Wait for the yes. Even if you were told to work on your own, do not skip this.
+1. Show a short plan:
+   - how many AIs in total, counting yourself and the checker, and what each one does
+   - when the work counts as done: the points from the user's plan if there is one, otherwise yours, with what matters most to them, the deadline and limits they named, and what they get at the end
+   - which assumptions the result depends on most
+   - that this uses several times more of their usage than normal, in tests about four to seven times as much
+
+   If you want more than four, say why fewer are not enough. Wait for the yes. Even if you were told to work on your own, do not skip this.
 2. Split by topic or by files, not by job titles, so that nobody needs another one's result.
    - **To find out or understand something:** helpers explore and report, you write the result.
    - **To build something:** first settle and write down what all parts share, such as data, names, look and how the parts connect. Build that core yourself and see it run. Only then give out parts, each in its own files. If the parts cannot be separated like that, build alone and use helpers only to explore and test.
@@ -53,7 +65,7 @@ If it is not, or if you are unsure, say in one sentence that a team would not ma
 
 ## 5. Check
 
-Start one new sub-agent that did not work on the task. Give it the task in the user's words, your checks, the project's rules and the finished result. Leave out how it was made and why.
+Start one new sub-agent that did not work on the task. Give it the task in the user's words, the plan if there is one, your checks, the project's rules and the finished result. Leave out how it was made and why.
 
 Tell the checker:
 

@@ -50,12 +50,24 @@ Take a quick look: does this project or chat already hold work, notes or plans? 
 ## 4. Finish
 
 1. Name the strongest reason against the plan, once, and ask if it changes anything. If they have already decided on that point, take the strongest one not discussed yet.
-2. Give a short summary: goal, for whom, done when, not included, decided by the user, assumed by you, still open. If existing notes are now wrong, show old and new.
+2. Give a short summary: goal, for whom (say so if that is the user, and how much they know about it), done when, not included, decided by the user, assumed by you, still open. If existing notes are now wrong, show old and new.
 3. Work out where the plan belongs:
    - The project's rules say where plans or notes go: exactly there, in the form they ask for.
    - There are rules or a clear structure, but nothing about plans: suggest a fitting place.
    - Neither: `plans/<short-name>.md`.
-   - No project folder: give the plan as one block to copy, and skip step 4.
-4. Show the exact path, warn if it could become public, and ask one last question: **Save**, **Save and start**, **Different place** or **Don't save**. If something is wrong, fix it and ask again.
+   - No project folder: give the plan as one block to copy, and skip the last question in step 5.
+4. Is the plan big enough for a team of AIs? It is when it has at least two parts that an AI can do without knowing each other's results, and each part means a lot to read, try or build. Typical are research on several large topics, or a program with several areas such as members, money and events. A single page, one text or a small change is not, and work that people do themselves does not count. If it is not big enough, or if you are unsure, leave out everything about Team V. If it is, say in one sentence that several AIs could share this work with Team V, and explain the choice in step 5: **Save** gives them the command for the team, which in tests used about four to seven times as much of their usage. **Save and start** means you do it alone now. Recommend one and say why.
+5. Show the exact path, warn if it could become public, and ask one last question: **Save**, **Save and start**, **Different place** or **Don't save**. If something is wrong, fix it and ask again.
 
 When saving, add to what is there. Replace only the outdated lines you showed. Leave out secrets and other people's private details.
+
+If the plan is big enough for a team, and they did not choose **Save and start**, end with the finished command, in a block of its own to copy:
+
+```
+/team-v <path of the plan, starting from the project folder>
+```
+
+- If the file holds more than this plan, add the plan's heading after the path. If nothing was saved, write "the plan above" instead of the path, in the user's language.
+- Before the command, in this order: what the work needs that this chat does not have, such as the internet, then that Team V must be installed, the same way as Grill V and from the same marketplace.
+- Say what to do with the command in one plain step: paste it into the message box here and send it exactly as it stands. Team V then shows its proposal first and starts only after their yes. A saved plan also works in a new chat in this project.
+- After the command, one sentence for those who do not want a team: they can tell you to start, then you do it alone and use far less. Only the user can start Team V.
