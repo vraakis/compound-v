@@ -37,19 +37,22 @@ A plugin is an add-on that teaches Claude something new.<br>Install it once, typ
 
 ### In the Claude app or on claude.ai
 
-1. Open [claude.ai/customize/plugins](https://claude.ai/customize/plugins) and sign in.
-2. Click **Add**, then **Add marketplace**. Enter:
+1. Open **Plugins** in the sidebar of the Claude app. If it says **Customize**, click that first, then **Plugins**. In the browser, go to [claude.ai/customize/plugins](https://claude.ai/customize/plugins).
+2. Click **Add**, then **Add marketplace**. If you are asked for the source, choose to add it from a repository.
+3. Enter this link and confirm:
 
    ```
-   vraakis/compound-v
+   https://github.com/vraakis/compound-v
    ```
 
-3. Install Grill V or Team V there.
-4. Open a new session in the app and start, for example with your idea:
+4. Install Grill V or Team V from the list.
+5. Open a new session and start, for example with your idea:
 
    ```
    /grill-v I want a shopping list app for my family
    ```
+
+The buttons can have slightly different names depending on your version.
 
 ### In the terminal
 
@@ -73,7 +76,8 @@ Or for Team V:
 
 ### Get a new version
 
-Updates usually do not arrive on their own. In the terminal, type `/plugin`, open **Marketplaces**, choose `compound-v`, then **Update marketplace**.
+- **In the Claude app:** On the **Plugins** page, check the Compound V marketplace for updates.
+- **In the terminal:** Type `/plugin`, open **Marketplaces**, choose `compound-v`, then **Update marketplace**. Updates usually do not arrive there on their own.
 
 ## Good to know
 
