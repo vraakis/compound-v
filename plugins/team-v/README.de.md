@@ -37,11 +37,11 @@ Ist deine Aufgabe zu klein für ein Team, sagt Claude das und erledigt sie allei
 
 ## Was passiert
 
-1. **Claude fragt nach,** wenn etwas Wichtiges unklar ist, höchstens drei Fragen.
+1. **Claude fragt nach,** wenn etwas Wichtiges unklar ist, höchstens drei Fragen, eine nach der anderen.
 2. **Du siehst den Plan:** wie viele KIs mitmachen und was jede tut. Los geht es erst nach deinem Ja.
 3. **Die KIs arbeiten gleichzeitig,** jede an ihrem Teil. Die KI, mit der du schreibst, leitet das Team und setzt alles zusammen.
 4. **Ein Prüfer sucht Fehler.** Das ist eine KI, die nicht mitgearbeitet hat. Echte Fehler werden einmal verbessert.
-5. **Du bekommst das Ergebnis,** dazu zwei kurze Zeilen: was geprüft wurde und was offen ist.
+5. **Du bekommst zuerst die kurze Antwort,** dazu das ganze Ergebnis, wenn es lang ist, als eigene Datei. Zwei Zeilen sagen, was geprüft wurde und was offen ist.
 
 ## Gut zu wissen
 

@@ -15,7 +15,7 @@ If no task is given, ask for it first.
 
 ## Always
 
-- Use the user's language. Match what they know: plain words and short explanations for beginners, brief and technical for professionals. Call sub-agents "helpers" and "checker".
+- Use the user's language. Match what they know: plain words and short explanations for beginners, brief and technical for professionals. Call sub-agents "helpers" and "checker", and say once that they are AIs.
 - Follow the project's own rules. Never open files that hold secrets, such as `.env` files, keys or password lists. Keep private details out of web searches.
 - Reading, searching, and creating or changing files the task needs is fine. Deleting, installing, buying, publishing and sending messages need the user's yes to exactly that. Helpers never do these things, they report the wish to you and you ask.
 - Never say something is done, tested or checked if it is not.
@@ -29,8 +29,8 @@ If it is not, or if you are unsure, say in one sentence that a team would not ma
 ## 2. Understand
 
 - Look at the files that matter for the task.
-- Ask only what would ruin the result if you guessed wrong, at most three questions, all in one message. Assume the rest. If almost everything is open, suggest planning it with `/grill-v` first.
-- Write down for yourself the checks that show the task is done: everything the user asked for, what this kind of work needs (see step 5), and that this user can really use the result, from opening it to the last step.
+- Ask only what would ruin the result if you guessed wrong, at most three questions, one per message, each with your recommendation. Assume the rest. If almost everything is open, suggest planning it with `/grill-v` first.
+- Write down for yourself the checks that show the task is done: everything the user asked for, what this kind of work needs (see step 5), and that this user understands the result and can really use it, from opening it to the last step.
 
 ## 3. Plan the team
 
@@ -49,7 +49,7 @@ If it is not, or if you are unsure, say in one sentence that a team would not ma
   - when they are done, and what to return: findings with proof, what is uncertain, what surprised them, what they could not check
 - If a helper fails or hangs, try once more, then do that part yourself or report it. Look for yourself whether promised files really exist.
 - Put the parts together critically. Where two reports contradict each other, or the whole result rests on one finding, look at the source yourself. Do the sums again across all parts. Run what was built as a whole, not only in pieces.
-- The result must read or work as if one person had made it: one line of thought, nothing twice, the most important first. Leave out findings that do not help this user.
+- The result must read or work as if one person had made it: one line of thought, nothing twice, the most important first. Leave out findings that do not help this user, and say what the others mean for them, for example why something is a disadvantage.
 
 ## 5. Check
 
@@ -60,7 +60,7 @@ Tell the checker:
 - Change nothing. Judge every check as passed, failed or could not be checked.
 - Prove every problem: the exact place, what is wrong, and what you ran, opened or read to know it. No matters of taste. "Nothing found" is a good answer.
 - Start with what would hurt the user most if it were wrong, and with the places where parts meet.
-- Go through it once as this user, with only what they know. Where would they get stuck?
+- Go through it once as this user, with only what they know. Name every word and sentence they would not understand and every place where they would get stuck. These count as real problems, not as taste.
 - Look at what counts for this kind of work:
   - **Code:** run it, run the tests, try empty, wrong and extreme input.
   - **Research:** open the sources. Do they say that? Are they current? What speaks against it?
@@ -74,9 +74,12 @@ Wait for the checker both times. Never hand over the result while a check is sti
 ## 6. Finish
 
 - While working, send only short messages, when a part is done or stuck.
-- End with the complete result, or where to find it and how to start using it, step by step if the user is a beginner. Say openly which numbers, examples and assumptions are your own.
-- Below it two short lines in words the user understands, one sentence each:
+- Start the final message with the short answer, five short sentences at most: what came out, what you recommend, what could still overturn that, and what the user has to do now, or that they have to do nothing.
+- The complete result comes below it, or in a file if it is long. A file holds only what its readers need for its purpose; instructions for later go on a separate sheet. Do not repeat the file in the message, only say where it is and how to start using it, step by step if the user is a beginner. Say openly which numbers, examples and assumptions are your own.
+- Decide yourself what you can decide. Keep what you will do apart from what only the user can do.
+- Below the result two short lines in words the user understands, one sentence each:
   - **Checked:** what was tried out or looked up.
   - **Open:** only what could change the user's decision or cause trouble.
+- If the user has to decide something, end with one question, the most important one, and your recommendation. Say how many questions come after it. Leave out steps that depend on the answer until you have it.
 
 If sub-agents are not available here, do everything yourself, go through your checks at the end, and say that nobody independent has checked it.

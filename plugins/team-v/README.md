@@ -37,11 +37,11 @@ If your task is too small for a team, Claude says so and does it alone.
 
 ## What happens
 
-1. **Claude asks** if something important is unclear, three questions at most.
+1. **Claude asks** if something important is unclear, three questions at most, one at a time.
 2. **You see the plan:** how many AIs take part and what each one does. Work starts only after your yes.
 3. **The AIs work at the same time,** each on its own part. The AI you are talking to leads the team and puts everything together.
 4. **A checker looks for mistakes.** This is an AI that did not work on the task. Real mistakes are fixed once.
-5. **You get the result,** plus two short lines: what was checked and what is still open.
+5. **You get the short answer first,** plus the full result, as a separate file if it is long. Two lines say what was checked and what is still open.
 
 ## Good to know
 
